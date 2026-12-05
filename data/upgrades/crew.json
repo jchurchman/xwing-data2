@@ -931,7 +931,6 @@
           {
             "type": "maneuver",
             "value": {
-              "speeds": [1, 2, 3],
               "bearings": ["B", "N"]
             },
             "amount": -1
