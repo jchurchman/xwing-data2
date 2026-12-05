@@ -68,13 +68,7 @@
       "xws": "ibtisam",
       "ability": "After you fully execute a maneuver, if you are stressed, you may roll 1 attack die. On a [Hit] or [Critical Hit] result, remove 1 stress token.",
       "image": "https://infinitearenas.com/xw2/images/pilots/ibtisam.png",
-      "slots": [
-        "Talent",
-        "Torpedo",
-        "Gunner",
-        "Astromech",
-        "Modification"
-      ],
+      "slots": ["Talent", "Torpedo", "Gunner", "Astromech", "Modification"],
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/ibtisam.png",
       "standard": true,
       "extended": true,

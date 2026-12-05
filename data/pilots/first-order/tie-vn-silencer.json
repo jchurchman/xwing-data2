@@ -80,7 +80,14 @@
         "text": "After you perform an action, you may perform a red [Barrel Roll] or red [Boost] action."
       },
       "conditions": ["illshowyouthedarkside"],
-      "slots": ["Torpedo", "Missile", "Force Power", "Talent", "Tech", "Configuration"],
+      "slots": [
+        "Torpedo",
+        "Missile",
+        "Force Power",
+        "Talent",
+        "Tech",
+        "Configuration"
+      ],
       "image": "https://infinitearenas.com/xw2/images/pilots/kyloren.png",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/kyloren.png",
       "standard": true,

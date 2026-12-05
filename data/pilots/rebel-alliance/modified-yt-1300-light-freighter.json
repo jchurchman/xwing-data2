@@ -174,7 +174,12 @@
         "name": "Solo",
         "text": "While you defend or perform an attack, if there are no other friendly ships at range 0-1, you may spend 1 [Charge] to reroll one of your dice."
       },
-      "standardLoadout": ["chewbacca-battleofyavin", "riggedcargochute", "millenniumfalcon", "l337sprogramming-battleofyavin"],
+      "standardLoadout": [
+        "chewbacca-battleofyavin",
+        "riggedcargochute",
+        "millenniumfalcon",
+        "l337sprogramming-battleofyavin"
+      ],
       "image": "https://infinitearenas.com/xw2/images/quickbuilds/hansolo-battleofyavin.png",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/hansolo-battleofyavin.png",
       "standard": true,
@@ -200,10 +205,20 @@
         { "difficulty": "White", "type": "Evade" },
         { "difficulty": "Red", "type": "Boost" },
         { "difficulty": "White", "type": "Rotate Arc" },
-        { "difficulty": "Red", "type": "Coordinate", "linked": { "difficulty": "Red", "type": "Focus" } }
+        {
+          "difficulty": "Red",
+          "type": "Coordinate",
+          "linked": { "difficulty": "Red", "type": "Focus" }
+        }
       ],
       "charges": { "value": 2, "recovers": 0 },
-      "standardLoadout": ["aceinthehole-battleoverendor", "itsatrap-battleoverendor", "niennunb", "airencracken-battleoverendor", "millenniumfalcon-battleoverendor"],
+      "standardLoadout": [
+        "aceinthehole-battleoverendor",
+        "itsatrap-battleoverendor",
+        "niennunb",
+        "airencracken-battleoverendor",
+        "millenniumfalcon-battleoverendor"
+      ],
       "image": "https://infinitearenas.com/xw2/images/quickbuilds/landocalrissian-battleoverendor.png",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/landocalrissian-battleoverendor.png",
       "standard": true,

@@ -421,7 +421,12 @@
         "text": "During the System Phase, you may perform a red [Barrel Roll] or red [Boost] action."
       },
       "cost": 4,
-      "standardLoadout": ["noescape-battleoverendor", "reckless-battleoverendor", "primedthrusters", "targetingmatrix-battleoverendor"],
+      "standardLoadout": [
+        "noescape-battleoverendor",
+        "reckless-battleoverendor",
+        "primedthrusters",
+        "targetingmatrix-battleoverendor"
+      ],
       "ability": "While you defend, if you are focused, roll 1 additional defense die.",
       "keywords": ["TIE"],
       "image": "https://infinitearenas.com/xw2/images/quickbuilds/sapphire2-battleoverendor.png",
@@ -442,7 +447,12 @@
       },
       "charges": { "value": 2, "recovers": 0 },
       "cost": 5,
-      "standardLoadout": ["apexpredator-battleoverendor", "noescape-battleoverendor", "blanksignature-battleoverendor", "feedbackemitter-battleoverendor"],
+      "standardLoadout": [
+        "apexpredator-battleoverendor",
+        "noescape-battleoverendor",
+        "blanksignature-battleoverendor",
+        "feedbackemitter-battleoverendor"
+      ],
       "ability": "After you perform an attack, you may spend 1 [Charge] and gain 1 deplete token to boost or barrel roll.",
       "keywords": ["TIE"],
       "image": "https://infinitearenas.com/xw2/images/quickbuilds/soontirfel-battleoverendor.png",
@@ -462,7 +472,11 @@
         "text": "During the System Phase, you may perform a red [Barrel Roll] or red [Boost] action."
       },
       "cost": 5,
-      "standardLoadout": ["noescape-battleoverendor", "outmaneuver", "fuelinjectionoverride-battleoverendor"],
+      "standardLoadout": [
+        "noescape-battleoverendor",
+        "outmaneuver",
+        "fuelinjectionoverride-battleoverendor"
+      ],
       "ability": "After you perform an [Evade] action, gain a calculate token",
       "keywords": ["TIE"],
       "image": "https://infinitearenas.com/xw2/images/quickbuilds/mausmonare-battleoverendor.png",

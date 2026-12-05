@@ -157,12 +157,7 @@
       "extended": true,
       "cost": 4,
       "loadout": 7,
-      "slots": [
-        "Astromech",
-        "Modification",
-        "Force Power",
-        "Force Power"
-      ],
+      "slots": ["Astromech", "Modification", "Force Power", "Force Power"],
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/macewindu.png",
       "keywords": ["Jedi", "Light Side"],
       "epic": true
@@ -235,12 +230,7 @@
       "image": "https://infinitearenas.com/xw2/images/pilots/barrissoffee.png",
       "cost": 4,
       "loadout": 9,
-      "slots": [
-        "Astromech",
-        "Modification",
-        "Force Power",
-        "Configuration"
-      ],
+      "slots": ["Astromech", "Modification", "Force Power", "Configuration"],
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/barrissoffee.png",
       "keywords": ["Jedi", "Light Side"],
       "epic": true
@@ -285,7 +275,13 @@
       "image": "https://infinitearenas.com/xw2/images/pilots/adigallia.png",
       "cost": 5,
       "loadout": 12,
-      "slots": ["Force Power", "Talent", "Astromech", "Configuration", "Modification"],
+      "slots": [
+        "Force Power",
+        "Talent",
+        "Astromech",
+        "Configuration",
+        "Modification"
+      ],
       "keywords": ["Jedi", "Light Side"],
       "epic": true
     }

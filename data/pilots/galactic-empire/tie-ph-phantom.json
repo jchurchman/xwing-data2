@@ -132,7 +132,11 @@
         "name": "Stygium Array",
         "text": "After you decloak, you may perform an [Evade] action. At the start of the End Phase, you may spend 1 evade token to gain 1 cloak token."
       },
-      "standardLoadout": ["withoutatrace-tiephphantom", "relaysystem-tiephphantom", "stygiumreserve-tiephphantom"],
+      "standardLoadout": [
+        "withoutatrace-tiephphantom",
+        "relaysystem-tiephphantom",
+        "stygiumreserve-tiephphantom"
+      ],
       "image": "https://infinitearenas.com/xw2/images/quickbuilds/whisper-tiephphantom.png",
       "artwork": "",
       "standard": true,
@@ -152,7 +156,11 @@
         "name": "Stygium Array",
         "text": "After you decloak, you may perform an [Evade] action. At the start of the End Phase, you may spend 1 evade token to gain 1 cloak token."
       },
-      "standardLoadout": ["silenthunter-tiephphantom", "stealthgambit-tiephphantom", "manualailerons-tiephphantom"],
+      "standardLoadout": [
+        "silenthunter-tiephphantom",
+        "stealthgambit-tiephphantom",
+        "manualailerons-tiephphantom"
+      ],
       "image": "https://infinitearenas.com/xw2/images/quickbuilds/whisper-tiephphantom.png",
       "artwork": "https://infinitearenas.com/xw2/images/quickbuilds/echo-tiephphantom.png",
       "standard": true,

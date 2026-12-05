@@ -931,8 +931,8 @@
           {
             "type": "maneuver",
             "value": {
-              "speeds": [1,2,3],
-              "bearings": ["B","N"]
+              "speeds": [1, 2, 3],
+              "bearings": ["B", "N"]
             },
             "amount": -1
           }
@@ -1945,9 +1945,7 @@
       }
     ],
     "cost": { "value": 3 },
-    "restrictions": [
-      { "factions": ["scumandvillainy", "separatistalliance"] }
-    ],
+    "restrictions": [{ "factions": ["scumandvillainy", "separatistalliance"] }],
     "standard": true,
     "extended": true,
     "epic": true
@@ -1969,9 +1967,7 @@
       }
     ],
     "cost": { "value": 11 },
-    "restrictions": [
-      { "factions": ["scumandvillainy", "separatistalliance"] }
-    ],
+    "restrictions": [{ "factions": ["scumandvillainy", "separatistalliance"] }],
     "standard": true,
     "extended": true,
     "epic": true
@@ -2200,9 +2196,7 @@
       }
     ],
     "cost": { "value": 7 },
-    "restrictions": [
-      { "factions": ["scumandvillainy", "galacticrepublic"] }
-    ],
+    "restrictions": [{ "factions": ["scumandvillainy", "galacticrepublic"] }],
     "standard": true,
     "extended": true,
     "epic": true
@@ -2370,9 +2364,7 @@
       }
     ],
     "cost": { "value": 10 },
-    "restrictions": [
-      { "factions": ["scumandvillainy", "separatistalliance"] }
-    ],
+    "restrictions": [{ "factions": ["scumandvillainy", "separatistalliance"] }],
     "standard": true,
     "extended": true,
     "epic": true
@@ -2438,9 +2430,7 @@
       }
     ],
     "cost": { "value": 9 },
-    "restrictions": [
-      { "factions": ["scumandvillainy", "separatistalliance"] }
-    ],
+    "restrictions": [{ "factions": ["scumandvillainy", "separatistalliance"] }],
     "standard": true,
     "extended": true,
     "epic": true
@@ -2461,9 +2451,7 @@
       }
     ],
     "cost": { "value": 2 },
-    "restrictions": [
-      { "factions": ["rebelalliance"], "names": ["Gar Saxon"] }
-    ],
+    "restrictions": [{ "factions": ["rebelalliance"], "names": ["Gar Saxon"] }],
     "standard": true,
     "extended": true,
     "epic": true
@@ -2525,9 +2513,7 @@
       }
     ],
     "cost": { "value": 10 },
-    "restrictions": [
-      { "factions": ["scumandvillainy", "galacticrepublic"] }
-    ],
+    "restrictions": [{ "factions": ["scumandvillainy", "galacticrepublic"] }],
     "standard": true,
     "extended": true,
     "epic": true

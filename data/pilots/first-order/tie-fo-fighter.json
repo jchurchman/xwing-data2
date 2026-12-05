@@ -48,13 +48,7 @@
       "ability": "While you defend or perform an attack, if you have a lock on the enemy ship, that ship's dice cannot be modified.",
       "image": "https://infinitearenas.com/xw2/images/pilots/midnight.png",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/midnight.png",
-      "slots": [
-        "Talent",
-        "Talent",
-        "Modification",
-        "Modification",
-        "Tech"
-      ],
+      "slots": ["Talent", "Talent", "Modification", "Modification", "Tech"],
       "standard": true,
       "extended": true,
       "keywords": ["TIE"],
