@@ -490,7 +490,7 @@
         "title": "Asajj Ventress",
         "type": "Command",
         "slots": ["Command", "Crew"],
-        "grants" : [
+        "grants": [
           {
             "type": "action",
             "value": {
@@ -545,7 +545,7 @@
         "title": "Hondo Ohnaka",
         "type": "Command",
         "slots": ["Command", "Crew"],
-        "grants" : [
+        "grants": [
           {
             "type": "action",
             "value": {
@@ -560,9 +560,7 @@
       }
     ],
     "cost": { "value": 7 },
-    "restrictions": [
-      { "sizes": ["Huge"] }
-    ]
+    "restrictions": [{ "sizes": ["Huge"] }]
   },
   {
     "name": "General Grievous",
@@ -605,9 +603,7 @@
       }
     ],
     "cost": { "value": "?" },
-    "restrictions": [
-      { "ships": ["gauntletfighter"] }
-    ]
+    "restrictions": [{ "ships": ["gauntletfighter"] }]
   },
   {
     "name": "Nien Nunb",

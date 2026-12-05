@@ -172,13 +172,7 @@
       "ability": "While you perform a primary or [Single Turret Arc] attack, you may reroll 1 attack die for each red token you have.",
       "cost": 3,
       "loadout": 9,
-      "slots": [
-        "Talent",
-        "Turret",
-        "Astromech",
-        "Device",
-        "Modification"
-      ],
+      "slots": ["Talent", "Turret", "Astromech", "Device", "Modification"],
       "keywords": ["Clone", "Y-wing"],
       "epic": true
     },
@@ -199,13 +193,7 @@
       "ability": "While you perform a [Single Turret Arc] attack, if your [Single Turret Arc] indicator is in your [Left Arc] or [Right Arc], you may change 1 blank result to a [Focus] result.",
       "cost": 3,
       "loadout": 10,
-      "slots": [
-        "Talent",
-        "Turret",
-        "Astromech",
-        "Device",
-        "Modification"
-      ],
+      "slots": ["Talent", "Turret", "Astromech", "Device", "Modification"],
       "keywords": ["Clone", "Y-wing"],
       "epic": true
     },

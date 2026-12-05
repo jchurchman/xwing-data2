@@ -44,11 +44,7 @@
       "xws": "howlrunner",
       "ability": "While a friendly ship at range 0-1 performs a primary attack, that ship may reroll 1 attack die.",
       "image": "https://infinitearenas.com/xw2/images/pilots/howlrunner.png",
-      "slots": [
-        "Talent",
-        "Talent",
-        "Modification"
-      ],
+      "slots": ["Talent", "Talent", "Modification"],
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/howlrunner.png",
       "standard": true,
       "extended": true,
@@ -201,13 +197,7 @@
       "ability": "Before a friendly TIE/ln fighter at range 0-1 would suffer 1 or more damage, you may spend 1 [Charge]. If you do, prevent that damage.",
       "image": "https://infinitearenas.com/xw2/images/pilots/idenversio.png",
       "charges": { "value": 1, "recovers": 0 },
-      "slots": [
-        "Talent",
-        "Talent",
-        "Cannon",
-        "Missile",
-        "Modification"
-      ],
+      "slots": ["Talent", "Talent", "Cannon", "Missile", "Modification"],
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/idenversio.png",
       "standard": true,
       "extended": true,
@@ -395,11 +385,7 @@
       "ability": "While you have 2 or fewer stress tokens, you can perform white actions, even while stressed. After you gain a stress token, you may perform a white action, if able.",
       "image": "https://infinitearenas.com/xw2/images/pilots/magnatolvan.png",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/magnatolvan.png",
-      "slots": [
-        "Talent",
-        "Cannon",
-        "Modification"
-      ],
+      "slots": ["Talent", "Cannon", "Modification"],
       "standard": true,
       "extended": true,
       "keywords": ["TIE"],
@@ -489,11 +475,19 @@
       "shipActions": [
         { "difficulty": "White", "type": "Focus" },
         { "difficulty": "White", "type": "Evade" },
-        { "difficulty": "White", "type": "Barrel Roll", "linked": { "difficulty": "Red", "type": "Evade" }},
+        {
+          "difficulty": "White",
+          "type": "Barrel Roll",
+          "linked": { "difficulty": "Red", "type": "Evade" }
+        },
         { "difficulty": "Red", "type": "Boost" }
       ],
       "cost": 3,
-      "standardLoadout": ["collected-battleoverendor", "elusive", "noescape-battleoverendor"],
+      "standardLoadout": [
+        "collected-battleoverendor",
+        "elusive",
+        "noescape-battleoverendor"
+      ],
       "ability": "After you defend, you may perform a red [Boost] action, even while stressed.",
       "keywords": ["TIE"],
       "image": "https://infinitearenas.com/xw2/images/quickbuilds/lieutenanthebsly-battleoverendor.png",
@@ -520,10 +514,19 @@
       "shipActions": [
         { "difficulty": "White", "type": "Focus" },
         { "difficulty": "White", "type": "Evade" },
-        { "difficulty": "White", "type": "Barrel Roll", "linked": { "difficulty": "Red", "type": "Evade" }}
+        {
+          "difficulty": "White",
+          "type": "Barrel Roll",
+          "linked": { "difficulty": "Red", "type": "Evade" }
+        }
       ],
       "cost": 3,
-      "standardLoadout": ["noescape-battleoverendor", "predator", "ionmaneuveringjet-battleoverendor", "targetingmatrix-battleoverendor"],
+      "standardLoadout": [
+        "noescape-battleoverendor",
+        "predator",
+        "ionmaneuveringjet-battleoverendor",
+        "targetingmatrix-battleoverendor"
+      ],
       "ability": "While you perform an attack at attack range 1-2, roll 1 additional attack die.",
       "keywords": ["TIE"],
       "image": "https://infinitearenas.com/xw2/images/quickbuilds/scythe6-battleoverendor.png",
@@ -551,11 +554,19 @@
       "shipActions": [
         { "difficulty": "White", "type": "Focus" },
         { "difficulty": "White", "type": "Evade" },
-        { "difficulty": "White", "type": "Barrel Roll", "linked": { "difficulty": "Red", "type": "Evade" }},
+        {
+          "difficulty": "White",
+          "type": "Barrel Roll",
+          "linked": { "difficulty": "Red", "type": "Evade" }
+        },
         { "difficulty": "Red", "type": "Coordinate" }
       ],
       "cost": 4,
-      "standardLoadout": ["noescape-battleoverendor", "ruthless", "swarmtactics"],
+      "standardLoadout": [
+        "noescape-battleoverendor",
+        "ruthless",
+        "swarmtactics"
+      ],
       "ability": "During the End Phase, you may choose up to 2 friendly small ships at range 0-2. You and the chosen ships may perform a red [Barrel Roll] or red [Boost] action.",
       "keywords": ["TIE"],
       "image": "https://infinitearenas.com/xw2/images/quickbuilds/majormianda-battleoverendor.png",

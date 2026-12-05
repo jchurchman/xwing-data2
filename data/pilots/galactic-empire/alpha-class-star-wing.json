@@ -111,11 +111,23 @@
       "shipActions": [
         { "difficulty": "White", "type": "Focus" },
         { "difficulty": "White", "type": "Lock" },
-        { "difficulty": "White", "type": "SLAM", "linked": { "difficulty": "Red", "type": "Lock" } },
-        { "difficulty": "White", "type": "SLAM", "linked": { "difficulty": "Red", "type": "Reload" } },
+        {
+          "difficulty": "White",
+          "type": "SLAM",
+          "linked": { "difficulty": "Red", "type": "Lock" }
+        },
+        {
+          "difficulty": "White",
+          "type": "SLAM",
+          "linked": { "difficulty": "Red", "type": "Reload" }
+        },
         { "difficulty": "White", "type": "Reload" }
       ],
-      "standardLoadout": ["protontorpedoes", "saturationrockets-alphaclassstarwing", "electronicbaffle"],
+      "standardLoadout": [
+        "protontorpedoes",
+        "saturationrockets-alphaclassstarwing",
+        "electronicbaffle"
+      ],
       "image": "https://infinitearenas.com/xw2/images/quickbuilds/lieutenantkarsabi-alphaclassstarwing.png",
       "artwork": "",
       "standard": true,
@@ -137,11 +149,23 @@
       "shipActions": [
         { "difficulty": "White", "type": "Focus" },
         { "difficulty": "White", "type": "Lock" },
-        { "difficulty": "White", "type": "SLAM", "linked": { "difficulty": "Red", "type": "Lock" } },
-        { "difficulty": "White", "type": "SLAM", "linked": { "difficulty": "Red", "type": "Reload" } },
+        {
+          "difficulty": "White",
+          "type": "SLAM",
+          "linked": { "difficulty": "Red", "type": "Lock" }
+        },
+        {
+          "difficulty": "White",
+          "type": "SLAM",
+          "linked": { "difficulty": "Red", "type": "Reload" }
+        },
         { "difficulty": "White", "type": "Reload" }
       ],
-      "standardLoadout": ["longrangescanners-alphaclassstarwing", "ioncannon", "heavyplasmamissiles-alphaclassstarwing"],
+      "standardLoadout": [
+        "longrangescanners-alphaclassstarwing",
+        "ioncannon",
+        "heavyplasmamissiles-alphaclassstarwing"
+      ],
       "image": "https://infinitearenas.com/xw2/images/quickbuilds/majorvynder-alphaclassstarwing.png",
       "artwork": "",
       "standard": true,

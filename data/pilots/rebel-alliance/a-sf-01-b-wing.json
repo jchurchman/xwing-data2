@@ -218,12 +218,25 @@
       },
       "charges": { "value": 2, "recovers": 1 },
       "shipActions": [
-        { "difficulty": "White", "type": "Focus", "linked": { "difficulty": "Red", "type": "Barrel Roll" } },
+        {
+          "difficulty": "White",
+          "type": "Focus",
+          "linked": { "difficulty": "Red", "type": "Barrel Roll" }
+        },
         { "difficulty": "White", "type": "Lock" },
-        { "difficulty": "White", "type": "Barrel Roll", "linked": { "difficulty": "Red", "type": "Lock" } },
-        { "difficulty": "Red", "type": "Reload"}
+        {
+          "difficulty": "White",
+          "type": "Barrel Roll",
+          "linked": { "difficulty": "Red", "type": "Lock" }
+        },
+        { "difficulty": "Red", "type": "Reload" }
       ],
-      "standardLoadout": ["itsatrap-battleoverendor", "partinggift-battleoverendor", "protonrockets", "protonbombs"],
+      "standardLoadout": [
+        "itsatrap-battleoverendor",
+        "partinggift-battleoverendor",
+        "protonrockets",
+        "protonbombs"
+      ],
       "keywords": ["B-wing"],
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/adonfox-battleoverendor.png",
       "image": "https://infinitearenas.com/xw2/images/quickbuilds/adonfox-battleoverendor.png",
@@ -251,12 +264,25 @@
       ],
       "charges": { "value": 2, "recovers": 1 },
       "shipActions": [
-        { "difficulty": "White", "type": "Focus", "linked": { "difficulty": "Red", "type": "Barrel Roll" } },
+        {
+          "difficulty": "White",
+          "type": "Focus",
+          "linked": { "difficulty": "Red", "type": "Barrel Roll" }
+        },
         { "difficulty": "White", "type": "Lock" },
-        { "difficulty": "White", "type": "Barrel Roll", "linked": { "difficulty": "Red", "type": "Lock" } },
-        { "difficulty": "Red", "type": "Reload"}
+        {
+          "difficulty": "White",
+          "type": "Barrel Roll",
+          "linked": { "difficulty": "Red", "type": "Lock" }
+        },
+        { "difficulty": "Red", "type": "Reload" }
       ],
-      "standardLoadout": ["itsatrap-battleoverendor", "juke", "protontorpedoes", "ionbombs"],
+      "standardLoadout": [
+        "itsatrap-battleoverendor",
+        "juke",
+        "protontorpedoes",
+        "ionbombs"
+      ],
       "keywords": ["B-wing"],
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/ginamoonsong-battleoverendor.png",
       "image": "https://infinitearenas.com/xw2/images/quickbuilds/ginamoonsong-battleoverendor.png",
@@ -284,12 +310,25 @@
       ],
       "charges": { "value": 2, "recovers": 1 },
       "shipActions": [
-        { "difficulty": "White", "type": "Focus", "linked": { "difficulty": "Red", "type": "Barrel Roll" } },
+        {
+          "difficulty": "White",
+          "type": "Focus",
+          "linked": { "difficulty": "Red", "type": "Barrel Roll" }
+        },
         { "difficulty": "White", "type": "Lock" },
-        { "difficulty": "White", "type": "Barrel Roll", "linked": { "difficulty": "Red", "type": "Lock" } },
-        { "difficulty": "Red", "type": "Reload"}
+        {
+          "difficulty": "White",
+          "type": "Barrel Roll",
+          "linked": { "difficulty": "Red", "type": "Lock" }
+        },
+        { "difficulty": "Red", "type": "Reload" }
       ],
-      "standardLoadout": ["itsatrap-battleoverendor", "homingmissiles", "protonbombs", "delayedfuses"],
+      "standardLoadout": [
+        "itsatrap-battleoverendor",
+        "homingmissiles",
+        "protonbombs",
+        "delayedfuses"
+      ],
       "keywords": ["B-wing"],
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/braylenstramm-battleoverendor.png",
       "image": "https://infinitearenas.com/xw2/images/quickbuilds/braylenstramm-battleoverendor.png",

@@ -210,7 +210,11 @@
       "image": "https://infinitearenas.com/xw2/images/quickbuilds/wolffe-siegeofcoruscant.png",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/wolffe.png",
       "charges": { "value": 1, "recovers": 0 },
-      "standardLoadout": ["wolfpack-siegeofcoruscant", "veterantailgunner", "q7astromech"],
+      "standardLoadout": [
+        "wolfpack-siegeofcoruscant",
+        "veterantailgunner",
+        "q7astromech"
+      ],
       "standard": true,
       "extended": true,
       "keywords": ["Clone"],
@@ -230,7 +234,11 @@
       "ability": "After a friendly ship at range 0-2 in your [Left Arc] or [Right Arc] performs an attack, if you are not strained, you may acquire a lock on the defender.",
       "image": "https://infinitearenas.com/xw2/images/quickbuilds/jag-siegeofcoruscant.png",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/jag.png",
-      "standardLoadout": ["veterantailgunner", "r4pastromech", "synchronizedconsole"],
+      "standardLoadout": [
+        "veterantailgunner",
+        "r4pastromech",
+        "synchronizedconsole"
+      ],
       "standard": true,
       "extended": true,
       "keywords": ["Clone"],

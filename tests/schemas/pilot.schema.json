@@ -49,6 +49,15 @@
       "required": ["value", "recovers"],
       "additionalProperties": false
     },
+    "dial": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 3,
+        "maxLength": 3,
+        "pattern": "^[0-5][ABDEFKLNOPRSTY][RWBP]$"
+      }
+    },
     "slots": {
       "type": "array",
       "items": {

@@ -174,12 +174,7 @@
       },
       "image": "https://infinitearenas.com/xw2/images/pilots/lapin.png",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/lapin.png",
-      "slots": [
-        "Talent",
-        "Cannon",
-        "Modification",
-        "Modification"
-      ],
+      "slots": ["Talent", "Cannon", "Modification", "Modification"],
       "standard": true,
       "extended": true,
       "keywords": ["TIE"],

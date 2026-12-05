@@ -50,13 +50,7 @@
       },
       "image": "https://infinitearenas.com/xw2/images/pilots/killer.png",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/killer.png",
-      "slots": [
-        "Talent",
-        "Talent",
-        "Sensor",
-        "Cannon",
-        "Modification"
-      ],
+      "slots": ["Talent", "Talent", "Sensor", "Cannon", "Modification"],
       "standard": true,
       "extended": true,
       "epic": true,
@@ -77,11 +71,7 @@
       },
       "image": "https://infinitearenas.com/xw2/images/pilots/drift.png",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/drift.png",
-      "slots": [
-        "Talent",
-        "Sensor",
-        "Modification"
-      ],
+      "slots": ["Talent", "Sensor", "Modification"],
       "standard": true,
       "extended": true,
       "epic": true,
@@ -102,12 +92,7 @@
       },
       "image": "https://infinitearenas.com/xw2/images/pilots/boost.png",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/boost.png",
-      "slots": [
-        "Talent",
-        "Talent",
-        "Sensor",
-        "Modification"
-      ],
+      "slots": ["Talent", "Talent", "Sensor", "Modification"],
       "standard": true,
       "extended": true,
       "epic": true,
@@ -149,12 +134,7 @@
       },
       "image": "https://infinitearenas.com/xw2/images/pilots/knack.png",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/knack.png",
-      "slots": [
-        "Talent",
-        "Talent",
-        "Sensor",
-        "Modification"
-      ],
+      "slots": ["Talent", "Talent", "Sensor", "Modification"],
       "standard": true,
       "extended": true,
       "epic": true,
@@ -175,12 +155,7 @@
       },
       "image": "https://infinitearenas.com/xw2/images/pilots/hawk-clonez95headhunter.png",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/hawk-clonez95headhunter.png",
-      "slots": [
-        "Talent",
-        "Sensor",
-        "Modification",
-        "Modification"
-      ],
+      "slots": ["Talent", "Sensor", "Modification", "Modification"],
       "standard": true,
       "extended": true,
       "epic": true,
@@ -200,10 +175,7 @@
       },
       "image": "https://infinitearenas.com/xw2/images/pilots/7thskycorpspilot.png",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/7thskycorpspilot.png",
-      "slots": [
-        "Sensor",
-        "Modification"
-      ],
+      "slots": ["Sensor", "Modification"],
       "standard": true,
       "extended": true,
       "epic": true,
@@ -223,10 +195,7 @@
       },
       "image": "https://infinitearenas.com/xw2/images/pilots/reapersquadronscout.png",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/reapersquadronscout.png",
-      "slots": [
-        "Talent",
-        "Sensor"
-      ],
+      "slots": ["Talent", "Sensor"],
       "standard": true,
       "extended": true,
       "epic": true,
@@ -248,13 +217,7 @@
       },
       "image": "https://infinitearenas.com/xw2/images/pilots/slider.png",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/slider.png",
-      "slots": [
-        "Talent",
-        "Talent",
-        "Sensor",
-        "Modification",
-        "Modification"
-      ],
+      "slots": ["Talent", "Talent", "Sensor", "Modification", "Modification"],
       "standard": true,
       "extended": true,
       "epic": true,
@@ -275,11 +238,7 @@
       },
       "image": "https://infinitearenas.com/xw2/images/pilots/warthog-clonez95headhunter.png",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/warthog-clonez95headhunter.png",
-      "slots": [
-        "Talent",
-        "Sensor",
-        "Modification"
-      ],
+      "slots": ["Talent", "Sensor", "Modification"],
       "standard": true,
       "extended": true,
       "epic": true,

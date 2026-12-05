@@ -95,11 +95,7 @@
       "xws": "edriotwotubes",
       "ability": "Before you activate, if you are focused, you may perform an action.",
       "image": "https://infinitearenas.com/xw2/images/pilots/edriotwotubes.png",
-      "slots": [
-        "Missile",
-        "Illicit",
-        "Configuration"
-      ],
+      "slots": ["Missile", "Illicit", "Configuration"],
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/edriotwotubes.png",
       "standard": true,
       "extended": true,
@@ -156,13 +152,7 @@
       "xws": "kullbeesperado",
       "ability": "After you perform a [Barrel Roll] or [Boost] action, you may flip your equipped [Configuration] upgrade card.",
       "image": "https://infinitearenas.com/xw2/images/pilots/kullbeesperado.png",
-      "slots": [
-        "Talent",
-        "Missile",
-        "Astromech",
-        "Illicit",
-        "Configuration"
-      ],
+      "slots": ["Talent", "Missile", "Astromech", "Illicit", "Configuration"],
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/kullbeesperado.png",
       "standard": true,
       "extended": true,
@@ -179,13 +169,7 @@
       "xws": "leevantenza",
       "ability": "After you perform a [Barrel Roll] or [Boost] action, you may perform a red [Evade] action.",
       "image": "https://infinitearenas.com/xw2/images/pilots/leevantenza.png",
-      "slots": [
-        "Talent",
-        "Missile",
-        "Astromech",
-        "Illicit",
-        "Configuration"
-      ],
+      "slots": ["Talent", "Missile", "Astromech", "Illicit", "Configuration"],
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/leevantenza.png",
       "standard": true,
       "extended": true,
@@ -243,12 +227,7 @@
       "xws": "thanekyrell",
       "ability": "While you perform an attack, you may spend 1 [Focus], [Hit], or [Critical Hit] result to look at the defender's facedown damage cards, choose 1, and expose it.",
       "image": "https://infinitearenas.com/xw2/images/pilots/thanekyrell.png",
-      "slots": [
-        "Talent",
-        "Missile",
-        "Astromech",
-        "Configuration"
-      ],
+      "slots": ["Talent", "Missile", "Astromech", "Configuration"],
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/thanekyrell.png",
       "standard": true,
       "extended": true,
@@ -291,7 +270,12 @@
         "name": "Hope",
         "text": "After another friendly ship at range 0-3 is destroyed, you may perform a [Focus] or [Boost] action."
       },
-      "standardLoadout": ["attackspeed-battleofyavin", "selfless", "protontorpedoes", "r2f2-battleofyavin"],
+      "standardLoadout": [
+        "attackspeed-battleofyavin",
+        "selfless",
+        "protontorpedoes",
+        "r2f2-battleofyavin"
+      ],
       "image": "https://infinitearenas.com/xw2/images/quickbuilds/biggsdarklighter-battleofyavin.png",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/biggsdarklighter.png",
       "standard": true,
@@ -331,7 +315,11 @@
         "name": "Hope",
         "text": "After another friendly ship at range 0-3 is destroyed, you may perform a [Focus] or [Boost] action."
       },
-      "standardLoadout": ["advprotontorpedoes", "r5d8-battleofyavin", "unstablesublightengines-battleofyavin"],
+      "standardLoadout": [
+        "advprotontorpedoes",
+        "r5d8-battleofyavin",
+        "unstablesublightengines-battleofyavin"
+      ],
       "image": "https://infinitearenas.com/xw2/images/quickbuilds/jekporkins-battleofyavin.png",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/jekporkins.png",
       "standard": true,
@@ -352,7 +340,12 @@
         "name": "Hope",
         "text": "After another friendly ship at range 0-3 is destroyed, you may perform a [Focus] or [Boost] action."
       },
-      "standardLoadout": ["attackspeed-battleofyavin", "instinctiveaim", "protontorpedoes", "r2d2-battleofyavin"],
+      "standardLoadout": [
+        "attackspeed-battleofyavin",
+        "instinctiveaim",
+        "protontorpedoes",
+        "r2d2-battleofyavin"
+      ],
       "image": "https://infinitearenas.com/xw2/images/quickbuilds/lukeskywalker-battleofyavin.png",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/lukeskywalker.png",
       "standard": true,
@@ -372,7 +365,12 @@
         "name": "Hope",
         "text": "After another friendly ship at range 0-3 is destroyed, you may perform a [Focus] or [Boost] action."
       },
-      "standardLoadout": ["attackspeed-battleofyavin", "marksmanship", "protontorpedoes", "r2a3-battleofyavin"],
+      "standardLoadout": [
+        "attackspeed-battleofyavin",
+        "marksmanship",
+        "protontorpedoes",
+        "r2a3-battleofyavin"
+      ],
       "image": "https://infinitearenas.com/xw2/images/quickbuilds/wedgeantilles-battleofyavin.png",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/wedgeantilles.png",
       "standard": true,
@@ -389,12 +387,7 @@
       "loadout": 9,
       "xws": "corranhorn-t65xwing",
       "ability": "After you declare the defender of an attack, if you have a lock on the defender, a friendly ship may transfer their lock token from you to the defender.",
-      "slots": [
-        "Talent",
-        "Missile",
-        "Astromech",
-        "Configuration"
-      ],
+      "slots": ["Talent", "Missile", "Astromech", "Configuration"],
       "image": "https://infinitearenas.com/xw2/images/pilots/corranhorn-t65xwing.png",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/corranhorn-t65xwing.png",
       "standard": true,
@@ -478,12 +471,25 @@
         { "type": "shields", "value": 3 }
       ],
       "shipActions": [
-        { "difficulty": "White", "type": "Focus", "linked": { "difficulty": "Red", "type": "Boost" } },
+        {
+          "difficulty": "White",
+          "type": "Focus",
+          "linked": { "difficulty": "Red", "type": "Boost" }
+        },
         { "difficulty": "White", "type": "Lock" },
-        { "difficulty": "White", "type": "Barrel Roll", "linked": { "difficulty": "Red", "type": "Focus" } },
-        { "difficulty": "White", "type": "Boost"}
+        {
+          "difficulty": "White",
+          "type": "Barrel Roll",
+          "linked": { "difficulty": "Red", "type": "Focus" }
+        },
+        { "difficulty": "White", "type": "Boost" }
       ],
-      "standardLoadout": ["itsatrap-battleoverendor", "predator", "advprotontorpedoes", "r2a3-battleoverendor"],
+      "standardLoadout": [
+        "itsatrap-battleoverendor",
+        "predator",
+        "advprotontorpedoes",
+        "r2a3-battleoverendor"
+      ],
       "image": "https://infinitearenas.com/xw2/images/quickbuilds/wedgeantilles-battleoverendor.png",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/wedgeantilles-battleoverendor.png",
       "standard": true,
@@ -504,12 +510,24 @@
         "text": "After you perform a [Boost] action, gain a deplete token."
       },
       "shipActions": [
-        { "difficulty": "White", "type": "Focus", "linked": { "difficulty": "Red", "type": "Boost" } },
+        {
+          "difficulty": "White",
+          "type": "Focus",
+          "linked": { "difficulty": "Red", "type": "Boost" }
+        },
         { "difficulty": "White", "type": "Lock" },
-        { "difficulty": "White", "type": "Barrel Roll", "linked": { "difficulty": "Red", "type": "Focus" } },
-        { "difficulty": "White", "type": "Boost"}
+        {
+          "difficulty": "White",
+          "type": "Barrel Roll",
+          "linked": { "difficulty": "Red", "type": "Focus" }
+        },
+        { "difficulty": "White", "type": "Boost" }
       ],
-      "standardLoadout": ["itsatrap-battleoverendor", "plasmatorpedoes", "stabilizingastromech-battleoverendor"],
+      "standardLoadout": [
+        "itsatrap-battleoverendor",
+        "plasmatorpedoes",
+        "stabilizingastromech-battleoverendor"
+      ],
       "image": "https://infinitearenas.com/xw2/images/quickbuilds/yendor-battleoverendor.png",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/yendor-battleoverendor.png",
       "standard": true,
@@ -530,12 +548,25 @@
         "text": "After you perform a [Boost] action, gain a deplete token."
       },
       "shipActions": [
-        { "difficulty": "White", "type": "Focus", "linked": { "difficulty": "Red", "type": "Boost" } },
+        {
+          "difficulty": "White",
+          "type": "Focus",
+          "linked": { "difficulty": "Red", "type": "Boost" }
+        },
         { "difficulty": "White", "type": "Lock" },
-        { "difficulty": "White", "type": "Barrel Roll", "linked": { "difficulty": "Red", "type": "Focus" } },
-        { "difficulty": "White", "type": "Boost"}
+        {
+          "difficulty": "White",
+          "type": "Barrel Roll",
+          "linked": { "difficulty": "Red", "type": "Focus" }
+        },
+        { "difficulty": "White", "type": "Boost" }
       ],
-      "standardLoadout": ["itsatrap-battleoverendor", "ionmissiles", "modifiedr4punit-battleoverendor", "chaffparticles-battleoverendor"],
+      "standardLoadout": [
+        "itsatrap-battleoverendor",
+        "ionmissiles",
+        "modifiedr4punit-battleoverendor",
+        "chaffparticles-battleoverendor"
+      ],
       "image": "https://infinitearenas.com/xw2/images/quickbuilds/kendyidele-battleoverendor.png",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/kendyidele-battleoverendor.png",
       "standard": true,

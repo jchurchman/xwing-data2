@@ -129,14 +129,7 @@
       "keywords": ["Y-wing"],
       "cost": 3,
       "loadout": 8,
-      "slots": [
-        "Tech",
-        "Turret",
-        "Torpedo",
-        "Missile",
-        "Astromech",
-        "Device"
-      ],
+      "slots": ["Tech", "Turret", "Torpedo", "Missile", "Astromech", "Device"],
       "ability": "Before you engage, if you are not in any enemy ship's [Front Arc], you may acquire a lock on an enemy ship in your full front arc.",
       "caption": "Opportunity Knocks",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/leemakai.png",

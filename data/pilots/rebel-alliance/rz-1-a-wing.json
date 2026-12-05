@@ -155,12 +155,7 @@
       "keywords": ["A-wing", "Mandalorian"],
       "cost": 3,
       "loadout": 7,
-      "slots": [
-        "Talent",
-        "Modification",
-        "Modification",
-        "Configuration"
-      ],
+      "slots": ["Talent", "Modification", "Modification", "Configuration"],
       "ability": "While you defend or perform an attack, if the attack range is 1 and you are in the enemy ship's [Front Arc], you may change 1 of your results to an [Evade] or [Hit] result.",
       "caption": "Daughter of Mandalore",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/sabinewren-rz1awing.png",
@@ -281,11 +276,7 @@
       "cost": 3,
       "loadout": 7,
       "force": { "value": 1, "recovers": 0 },
-      "slots": [
-        "Talent",
-        "Missile",
-        "Configuration"
-      ],
+      "slots": ["Talent", "Missile", "Configuration"],
       "ability": "If you have no active [Force], after you reveal a bank [[Bank Left] or [Bank Right]] or turn [[Turn Left] or [Turn Right]] maneuver, you may increase the difficulty of the maneuver. If you do, perform that maneuver as a sideslip and recover 1 [Force].",
       "keywords": ["A-wing"],
       "image": "https://infinitearenas.com/xw2/images/pilots/keovenzee.png",
@@ -306,13 +297,7 @@
       "extended": true,
       "cost": 4,
       "loadout": 14,
-      "slots": [
-        "Talent",
-        "Talent",
-        "Cannon",
-        "Missile",
-        "Configuration"
-      ],
+      "slots": ["Talent", "Talent", "Cannon", "Missile", "Configuration"],
       "ability": "While you have 2 or fewer stress tokens, you may perform actions, even while stressed.",
       "keywords": ["A-wing"],
       "image": "https://infinitearenas.com/xw2/images/pilots/tychocelchu.png",
@@ -400,11 +385,19 @@
         { "difficulty": "White", "type": "Focus" },
         { "difficulty": "White", "type": "Evade" },
         { "difficulty": "White", "type": "Lock" },
-        { "difficulty": "White", "type": "Barrel Roll", "linked": { "difficulty": "Red", "type": "Focus" } },
+        {
+          "difficulty": "White",
+          "type": "Barrel Roll",
+          "linked": { "difficulty": "Red", "type": "Focus" }
+        },
         { "difficulty": "White", "type": "Boost" },
         { "difficulty": "White", "type": "SLAM" }
       ],
-      "standardLoadout": ["heroicsacrifice-battleoverendor", "itsatrap-battleoverendor", "protonrockets"],
+      "standardLoadout": [
+        "heroicsacrifice-battleoverendor",
+        "itsatrap-battleoverendor",
+        "protonrockets"
+      ],
       "ability": "While defending, you may gain a strain token to change 1 [Focus] result to an [Evade] result.",
       "keywords": ["A-wing"],
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/arvelcrynyd-battleoverendor.png",
@@ -431,13 +424,26 @@
         { "type": "shields", "value": 3 }
       ],
       "shipActions": [
-        { "difficulty": "White", "type": "Focus", "linked": { "difficulty": "Red", "type": "Reload" } },
+        {
+          "difficulty": "White",
+          "type": "Focus",
+          "linked": { "difficulty": "Red", "type": "Reload" }
+        },
         { "difficulty": "White", "type": "Evade" },
         { "difficulty": "White", "type": "Lock" },
         { "difficulty": "White", "type": "Barrel Roll" },
-        { "difficulty": "White", "type": "Boost", "linked": { "difficulty": "Red", "type": "Evade" } }
+        {
+          "difficulty": "White",
+          "type": "Boost",
+          "linked": { "difficulty": "Red", "type": "Evade" }
+        }
       ],
-      "standardLoadout": ["itsatrap-battleoverendor", "juke", "protonrockets", "chaffparticles-battleoverendor"],
+      "standardLoadout": [
+        "itsatrap-battleoverendor",
+        "juke",
+        "protonrockets",
+        "chaffparticles-battleoverendor"
+      ],
       "ability": "While you are disarmed, you can still perform [Missile] attacks. When you perform a [Missile] attack while disarmed, roll a maximum of 4 dice.",
       "keywords": ["A-wing"],
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/tychocelchu-battleoverendor.png",
@@ -463,7 +469,12 @@
         { "type": "hull", "value": 2 },
         { "type": "shields", "value": 2 }
       ],
-      "standardLoadout": ["itsatrap-battleoverendor", "precisiontunedcannons-battleoverendor", "chaffparticles-battleoverendor", "targetassistalgorithm-battleoverendor"],
+      "standardLoadout": [
+        "itsatrap-battleoverendor",
+        "precisiontunedcannons-battleoverendor",
+        "chaffparticles-battleoverendor",
+        "targetassistalgorithm-battleoverendor"
+      ],
       "ability": "While defending, you may gain 1 strain token to change up to 2 of your blank results to [Focus] results.",
       "keywords": ["A-wing"],
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/gemmersojan-battleoverendor.png",

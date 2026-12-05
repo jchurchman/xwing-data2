@@ -927,6 +927,15 @@
         "type": "Crew",
         "ability": "Decrease the difficulty of your bank maneuvers ([Bank Left] and [Bank Right]).",
         "slots": ["Crew"],
+        "grants": [
+          {
+            "type": "maneuver",
+            "value": {
+              "bearings": ["B", "N"]
+            },
+            "amount": -1
+          }
+        ],
         "image": "https://infinitearenas.com/xw2/images/upgrades/niennunb.png",
         "artwork": "https://infinitearenas.com/xw2/images/artwork/upgrades/niennunb.png"
       }
@@ -1935,9 +1944,7 @@
       }
     ],
     "cost": { "value": 3 },
-    "restrictions": [
-      { "factions": ["scumandvillainy", "separatistalliance"] }
-    ],
+    "restrictions": [{ "factions": ["scumandvillainy", "separatistalliance"] }],
     "standard": true,
     "extended": true,
     "epic": true
@@ -1959,9 +1966,7 @@
       }
     ],
     "cost": { "value": 11 },
-    "restrictions": [
-      { "factions": ["scumandvillainy", "separatistalliance"] }
-    ],
+    "restrictions": [{ "factions": ["scumandvillainy", "separatistalliance"] }],
     "standard": true,
     "extended": true,
     "epic": true
@@ -2190,9 +2195,7 @@
       }
     ],
     "cost": { "value": 7 },
-    "restrictions": [
-      { "factions": ["scumandvillainy", "galacticrepublic"] }
-    ],
+    "restrictions": [{ "factions": ["scumandvillainy", "galacticrepublic"] }],
     "standard": true,
     "extended": true,
     "epic": true
@@ -2360,9 +2363,7 @@
       }
     ],
     "cost": { "value": 10 },
-    "restrictions": [
-      { "factions": ["scumandvillainy", "separatistalliance"] }
-    ],
+    "restrictions": [{ "factions": ["scumandvillainy", "separatistalliance"] }],
     "standard": true,
     "extended": true,
     "epic": true
@@ -2428,9 +2429,7 @@
       }
     ],
     "cost": { "value": 9 },
-    "restrictions": [
-      { "factions": ["scumandvillainy", "separatistalliance"] }
-    ],
+    "restrictions": [{ "factions": ["scumandvillainy", "separatistalliance"] }],
     "standard": true,
     "extended": true,
     "epic": true
@@ -2451,9 +2450,7 @@
       }
     ],
     "cost": { "value": 2 },
-    "restrictions": [
-      { "factions": ["rebelalliance"], "names": ["Gar Saxon"] }
-    ],
+    "restrictions": [{ "factions": ["rebelalliance"], "names": ["Gar Saxon"] }],
     "standard": true,
     "extended": true,
     "epic": true
@@ -2515,9 +2512,7 @@
       }
     ],
     "cost": { "value": 10 },
-    "restrictions": [
-      { "factions": ["scumandvillainy", "galacticrepublic"] }
-    ],
+    "restrictions": [{ "factions": ["scumandvillainy", "galacticrepublic"] }],
     "standard": true,
     "extended": true,
     "epic": true

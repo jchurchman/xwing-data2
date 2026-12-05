@@ -24,6 +24,52 @@ Conditions: `conditionname-expansionname-productsku`
 
 XWS ids have to be unique per type (pilot/upgrade/condition/etc) and do not collide with ids of other types. So there can be a `hansolo` _pilot_ and a `hansolo` _upgrade_, but there cannot be two upgrades with the `hansolo` xws id (regardless of the slot of those upgrades). One of those cards would get the `-slotname` suffix (for example: `hansolo-gunner`).
 
+## Dials and maneuver grants
+
+### Dial codes
+
+A ship's `dial` lists its maneuvers as three-character codes: speed, bearing, difficulty. For example, `3TW` is a white speed 3 left turn.
+
+| Bearing | Maneuver         | Bearing | Maneuver            |
+| ------- | ---------------- | ------- | ------------------- |
+| `T`     | Turn left        | `K`     | Koiogran turn       |
+| `B`     | Bank left        | `L`     | Segnor's loop left  |
+| `F`     | Straight         | `P`     | Segnor's loop right |
+| `N`     | Bank right       | `E`     | Tallon roll left    |
+| `Y`     | Turn right       | `R`     | Tallon roll right   |
+| `O`     | Stationary       | `A`     | Reverse bank left   |
+| `S`     | Reverse straight | `D`     | Reverse bank right  |
+
+Difficulty is the third character: `B` blue, `W` white, `R` red, `P` purple. The same letter can mean a bearing or a difficulty depending on its position: in `3RR`, the first `R` is a Tallon roll right and the second is red.
+
+### Pilot dials
+
+A pilot whose card gives it a different dial has its own `dial`, in the same format as the ship's. It replaces the ship's dial for that pilot. For example, Stomeroni Starck flies a T-70 X-wing with an RZ-2 A-wing dial.
+
+### Maneuver grants
+
+An upgrade that always changes the difficulty of some maneuvers has a `maneuver` grant on the side that does it:
+
+```json
+{
+  "type": "maneuver",
+  "value": {
+    "speeds": [3],
+    "bearings": ["T", "B", "F", "N", "Y"]
+  },
+  "amount": -1
+}
+```
+
+- `bearings`: the bearing codes the grant applies to, from the table above.
+- `speeds`: the speeds it applies to.
+- Leaving out `speeds` or `bearings` means every speed or every bearing. Leave them out when the card does not name them. For example, "your bank maneuvers" lists only `"bearings": ["B", "N"]`.
+- `amount`: how many steps the difficulty changes. `-1` decreases it (red to white, white to blue) and `1` increases it (blue to white, white to red). Blue cannot go lower and red cannot go higher.
+
+A card with several effects has one grant for each. TIE Defender Elite has turns at `-1` and Koiogran turns at `1`.
+
+Only effects that always apply are recorded as grants. Effects that depend on the game state (being shielded or damaged, spending a charge, which side of a card is face up) or that are optional each round stay in the card's text.
+
 ## Scripts
 
 There are a few scripts that make it easier to work on the data.
@@ -32,10 +78,9 @@ You can run these scripts using `npm` or `yarn`.
 
 ### Scripts to update data
 
-| Script                | Description                                                                                                         |
-| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| Script                                 | Description                                                                                                                                                   |
+| -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `yarn ts-node ./scripts/amg/parser.ts` | Scrape ship_points.xlsx and upgrade_points.xlsx for points and format legality (Excel sheets creaed from AMG PDFs using https://www.ilovepdf.com/pdf_to_excel |
-
 
 ### Scripts to work with the repository
 

@@ -91,12 +91,7 @@
       "loadout": 7,
       "xws": "ndrusuhlak",
       "ability": "While you perform a primary attack, if there are no other friendly ships at range 0-2, roll 1 additional attack die.",
-      "slots": [
-        "Talent",
-        "Missile",
-        "Missile",
-        "Illicit"
-      ],
+      "slots": ["Talent", "Missile", "Missile", "Illicit"],
       "image": "https://infinitearenas.com/xw2/images/pilots/ndrusuhlak.png",
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/ndrusuhlak.png",
       "standard": true,

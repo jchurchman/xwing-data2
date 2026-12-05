@@ -153,7 +153,14 @@
       "initiative": 3,
       "cost": 4,
       "loadout": 15,
-      "slots": ["Missile", "Missile", "Crew", "Device", "Modification", "Configuration"],
+      "slots": [
+        "Missile",
+        "Missile",
+        "Crew",
+        "Device",
+        "Modification",
+        "Configuration"
+      ],
       "limited": 2,
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/onderonoppressor.png",
       "image": "https://infinitearenas.com/xw2/images/pilots/onderonoppressor.png",

@@ -104,12 +104,7 @@
       "standard": true,
       "epic": true,
       "cost": 7,
-      "slots": [
-        "Force Power",
-        "Talent",
-        "Astromech",
-        "Modification"
-      ],
+      "slots": ["Force Power", "Talent", "Astromech", "Modification"],
       "artwork": "https://infinitearenas.com/xw2/images/artwork/pilots/plokoon-delta7baethersprite.png",
       "keywords": ["Jedi", "Light Side"],
       "loadout": 19,
